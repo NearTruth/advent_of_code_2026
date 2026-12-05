@@ -1,0 +1,1 @@
+l="".join([l[:-1]for l in open("4")]);print([1if any([len(set(l[s::w])-{"?"})>1for s in range(w)])else 0for w in range(1,len(l)+1)].index(0)+1)

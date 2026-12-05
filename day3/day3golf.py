@@ -1,0 +1,2 @@
+*g,_=open("3").read().split('\n');l=len(g);print(sum([1 for w in range(1,l+1)for i in range(l-w)for j in range(l-w)if"#"==g[i][j]==g[i][j+w]==g[i+w][j]==g[i+w][j+w]]))
+*g,_=open("3").read().split('\n');l=len(g);print(sum([1 for w in range(1,l+1)for s in range(w)for i in range(l-w)for j in range(l-w)if"#"==g[i][j+s]==g[i+s][j+w]==g[i+w-s][j]==g[i+w][j+w-s]]))

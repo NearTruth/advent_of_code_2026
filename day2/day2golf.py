@@ -1,0 +1,1 @@
+p,s=0,"roygbv";_,d,_=zip(*[(k:=s.find(c),(k-p-1)%6+1,p:=k)for c in open("2").read()]);print(sum(d))

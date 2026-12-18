@@ -37,7 +37,6 @@ def bfs(grid, distances, starts):
 
 def visit_a_star(grid, distances, location_item, visited):
     new_front_items = []
-    print(location_item)
     for dir in [(1, 0), (0, 1), (-1, 0), (0, -1)]:
         next_locs = []
         for loc in location_item[1]:

@@ -356,9 +356,10 @@ def expand_components(grid):
 
 
 def save_mat(mat):
-    with open("9_start_simplified2", "w") as f:
+    with open("9_start_simplified_coloured", "w") as f:
         for row in mat:
             f.write("".join(row) + "\n")
+
 
 def test_colouring():
     char_grid = []
@@ -378,10 +379,9 @@ def test_colouring():
 
 
 
-
 def main():
     char_grid = []
-    for line in open("9_start_simplified2"):
+    for line in open("9_start_simplified_coloured"):
         char_grid.append([c for c in line[:-1]])
     collect_vars(char_grid)
     print(count_dots(char_grid))
@@ -448,6 +448,7 @@ def main():
     print(calculate_cost(char_grid))
     save_mat(char_grid)
 
+test_colouring()
 main()
 
 

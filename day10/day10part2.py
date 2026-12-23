@@ -51,6 +51,7 @@ def visit_a_star(grid, distances, location_item, visited):
             new_front_items.append((heuristic, tuple(next_locs), location_item[2] + 1))
     return new_front_items
 
+
 def a_star(grid, distances, shelters, starts):
     bfs(grid, distances, shelters)
     # now we have the distances from every node to nearest shelter

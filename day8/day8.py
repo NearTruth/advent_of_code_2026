@@ -29,8 +29,6 @@ def find_location(start, target_len):
     rev_start = left_n - extent_start - target_len
     return left_n - 1 + rev_start, target_len
 
-
-
 def triangle_less(n):
     return math.floor((math.sqrt(8 * n + 1)+1) / 2)
 
